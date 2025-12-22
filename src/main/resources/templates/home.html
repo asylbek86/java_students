@@ -1,0 +1,124 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title th:text="${title}"/>
+    <link rel="stylesheet" href="style.css" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+<body>
+
+<header th:insert="blocks/header :: header">
+
+</header>
+
+
+<!-- Hero -->
+<main class="container">
+    <section class="hero">
+        <div class="hero-inner">
+            <h1>Табигый жашоого чакырабыз — EcoLife менен күн сайын жашыл кадам коюңуз</h1>
+            <p>EcoLife — экология, кайра иштетүү, жашыл өнүмдөр жана практикалык кеңештер жөнүндө жөнөкөй, түшүнүктүү материалдар.</p>
+
+            <div class="actions">
+                <a class="btn" href="#services">Баштоо</a>
+                <a class="btn-outline" href="#blog">Окуу</a>
+            </div>
+
+            <div class="card highlight">
+                <div class="feature">
+                    <div class="feature-icon">♻</div>
+                    <div>
+                        <div class="feature-title">5 айда 1200 кг таштанды азайттык</div>
+                        <div class="feature-sub">Жергиликтүү долбоорлор жана коомдук демилгелер</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="Eco nature" />
+        </div>
+    </section>
+
+    <!-- Биз жөнүндө -->
+    <section id="about" class="grid">
+        <div class="card">
+            <h3>Биз жөнүндө</h3>
+            <p>EcoLife — үйдө жана шаарда жашыл жашоо стилин жайылтуу үчүн жөнөкөй колдонмо.</p>
+        </div>
+        <div class="card">
+            <h3>Максат</h3>
+            <p>Кичинекей кадамдар — чоң натыйжа. Жашоодо экологиялык адаттарды киргизүүгө жардам беребиз.</p>
+        </div>
+        <div class="card">
+            <h3>Коом</h3>
+            <p>Волонтердук акциялар, вебинарлар жана таза шаардын демилгелери.</p>
+        </div>
+    </section>
+
+    <!-- Кызматтар -->
+    <section id="services" class="section">
+        <h2>Кызматтар</h2>
+        <div class="features">
+            <div class="card">
+                <h4>Блог жана материалдар</h4>
+                <p>Күнүмдүк жашоого ылайыктуу кеңештер, DIY идеялар.</p>
+            </div>
+            <div class="card">
+                <h4>Жашыл өнүмдөр</h4>
+                <p>Эко товарлар жана сунушталган бренддер.</p>
+            </div>
+            <div class="card">
+                <h4>Жергиликтүү долбоорлор</h4>
+                <p>Коомдук иш-чаралар жана волонтерлук.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блог -->
+    <section id="blog" class="section">
+        <h2>Акыркы макалалар</h2>
+        <div class="posts">
+            <article class="post card">
+                <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d" alt="" />
+                <h4>Үйдө компост жасоо</h4>
+                <p>Баштоо жол-жоболору жана кеңештер.</p>
+            </article>
+
+            <article class="post card">
+                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="" />
+                <h4>Пластикти азайтуу</h4>
+                <p>Күнүмдүк практика үчүн 7 жөнөкөй ыкма.</p>
+            </article>
+
+            <article class="post card">
+                <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="" />
+                <h4>Үй-бүлөлүк бакча</h4>
+                <p>Кичинекей бакча идеялары жана кеңештер.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Байланыш -->
+    <section id="contact" class="section">
+        <h2>Байланыш</h2>
+        <div class="card contact">
+            <form>
+                <input type="text" placeholder="Атыңыз" />
+                <input type="email" placeholder="Email" />
+                <textarea rows="4" placeholder="Суроо/пикир"></textarea>
+                <button class="btn" type="button">Жөнөтүү</button>
+            </form>
+        </div>
+    </section>
+
+</main>
+
+
+<div th:insert="blocks/footer :: footer">
+
+</div>
+
+<!--<p th:text="|Салам, ${title}!|" />-->
+</body>
+</html>

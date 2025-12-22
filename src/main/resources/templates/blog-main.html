@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>blog</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header th:insert="blocks/header :: header">
+
+</header>
+
+
+<!-- Hero -->
+<main class="container">
+    <section class="hero">
+        <div class="hero-inner">
+            <h1>Табигый жашоого чакырабыз — EcoLife менен күн сайын жашыл кадам коюңуз</h1>
+            <p>EcoLife — экология, кайра иштетүү, жашыл өнүмдөр жана практикалык кеңештер жөнүндө жөнөкөй, түшүнүктүү материалдар.</p>
+
+            <div class="actions">
+                <a class="btn" href="#services">Баштоо</a>
+                <a class="btn-outline" href="#blog">Окуу</a>
+            </div>
+
+            <div class="card highlight">
+                <div class="feature">
+                    <div class="feature-icon">♻</div>
+                    <div>
+                        <div class="feature-title">5 айда 1200 кг таштанды азайттык</div>
+                        <div class="feature-sub">Жергиликтүү долбоорлор жана коомдук демилгелер</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="Eco nature" />
+        </div>
+    </section>
+
+    <div th:each="el : ${posts}">
+
+        <h3 th:text="${el.name}"/>
+        <h3 th:text="${el.surname}"/>
+        <a th:href="'/blog/' + ${el.id}">Детальнее</a>
+
+    </div>
+
+
+
+<div th:insert="blocks/footer :: footer">
+
+</div>
+</body>
+</html>
