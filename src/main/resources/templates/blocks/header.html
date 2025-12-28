@@ -1,25 +1,47 @@
 <div th:fragment="header">
-    <!-- Навигация -->
-    <header class="container">
-        <div class="nav">
-            <div class="brand">
-                <div class="logo">E</div>
-                <div>
-                    <div class="brand-title">EcoLife</div>
-                    <div class="brand-sub">Табигый жашоо & жашыл идеялар</div>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+            <div class="container">
+
+                <!-- Лого + университет аты -->
+                <a class="navbar-brand d-flex align-items-center" href="/">
+                    <div class="logo bg-primary text-white rounded-circle d-flex justify-content-center align-items-center me-2" style="width:40px; height:40px; font-weight:bold;">
+                        K
+                    </div>
+                    <div>
+                        <div class="fw-bold">Кыргыз Университети</div>
+                        <small class="text-muted">Билим • Илим • Келечек</small>
+                    </div>
+                </a>
+
+                <!-- Hamburger toggle -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav" aria-controls="navbarNav"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Меню -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/">Башкы бет</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/about">Биз жөнүндө</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/blog">Абитуренттер</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/faculties">Факультеттер</a>
+                        </li>
+                    </ul>
+
+                    <!-- Call-to-Action -->
+                    <a class="btn btn-primary ms-3" href="/blog/add">Кошулуу</a>
                 </div>
             </div>
-            <nav>
-                <ul>
-                    <li><a href="/">Башкы бет</a></li>
-                    <li><a href="/about">Биз жөнүндө</a></li>
-                    <li><a href="/blog">Блог</a></li>
-                    <li><a href="/blog/add">Добавить статью</a></li>
-                    <li><a href="#services">Кызматтар</a></li>
-                    <li><a href="#contact">Байланыш</a></li>
-                </ul>
-            </nav>
-            <button class="btn">Колдонуу</button>
-        </div>
+        </nav>
     </header>
 </div>

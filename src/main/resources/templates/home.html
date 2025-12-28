@@ -1,124 +1,152 @@
-<!DOCTYPE HTML>
-<html xmlns:th="http://www.thymeleaf.org">
+<!DOCTYPE html>
+<html lang="ky" xmlns:th="http://www.thymeleaf.org">
 <head>
-    <title th:text="${title}"/>
-    <link rel="stylesheet" href="style.css" />
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${title}">Кыргыз Университети</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
-<body>
 
-<header th:insert="blocks/header :: header">
+<body class="bg-light">
 
-</header>
+<!-- HEADER -->
+<header th:insert="blocks/header :: header"></header>
 
+<!-- HERO -->
+<section class="bg-dark text-white py-5">
+    <div class="container text-center">
+        <h1 class="display-5 fw-bold">Кыргыз Университети</h1>
+        <p class="lead mt-3">
+            Билим • Илим • Келечек
+        </p>
+    </div>
+</section>
 
-<!-- Hero -->
-<main class="container">
-    <section class="hero">
-        <div class="hero-inner">
-            <h1>Табигый жашоого чакырабыз — EcoLife менен күн сайын жашыл кадам коюңуз</h1>
-            <p>EcoLife — экология, кайра иштетүү, жашыл өнүмдөр жана практикалык кеңештер жөнүндө жөнөкөй, түшүнүктүү материалдар.</p>
+<!-- MAIN -->
+<main class="container my-5">
 
-            <div class="actions">
-                <a class="btn" href="#services">Баштоо</a>
-                <a class="btn-outline" href="#blog">Окуу</a>
+    <!-- Биз жөнүндө -->
+    <section class="mb-5">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Биз жөнүндө</h5>
+                        <p class="card-text">
+                            Кыргыз Университети — заманбап билим берүү, илимий изилдөө
+                            жана эл аралык кызматташтыкты өнүктүргөн жогорку окуу жай.
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <div class="card highlight">
-                <div class="feature">
-                    <div class="feature-icon">♻</div>
-                    <div>
-                        <div class="feature-title">5 айда 1200 кг таштанды азайттык</div>
-                        <div class="feature-sub">Жергиликтүү долбоорлор жана коомдук демилгелер</div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Максатыбыз</h5>
+                        <p class="card-text">
+                            Коомго пайдалуу, атаандаштыкка жөндөмдүү адистерди даярдоо
+                            жана өлкөнүн өнүгүүсүнө салым кошуу.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Студенттик жашоо</h5>
+                        <p class="card-text">
+                            Илимий клубдар, спорт, маданий иш-чаралар жана
+                            эл аралык программалар.
+                        </p>
                     </div>
                 </div>
             </div>
         </div>
-
-        <div class="hero-image">
-            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="Eco nature" />
-        </div>
     </section>
 
-    <!-- Биз жөнүндө -->
-    <section id="about" class="grid">
-        <div class="card">
-            <h3>Биз жөнүндө</h3>
-            <p>EcoLife — үйдө жана шаарда жашыл жашоо стилин жайылтуу үчүн жөнөкөй колдонмо.</p>
-        </div>
-        <div class="card">
-            <h3>Максат</h3>
-            <p>Кичинекей кадамдар — чоң натыйжа. Жашоодо экологиялык адаттарды киргизүүгө жардам беребиз.</p>
-        </div>
-        <div class="card">
-            <h3>Коом</h3>
-            <p>Волонтердук акциялар, вебинарлар жана таза шаардын демилгелери.</p>
-        </div>
-    </section>
+    <!-- Факультеттер -->
+    <section class="mb-5">
+        <h2 class="text-center mb-4">Факультеттер</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card shadow-sm text-center">
+                    <div class="card-body">
+                        <h5>Маалыматтык технологиялар</h5>
+                        <p>Программалоо, IT, жасалма интеллект</p>
+                    </div>
+                </div>
+            </div>
 
-    <!-- Кызматтар -->
-    <section id="services" class="section">
-        <h2>Кызматтар</h2>
-        <div class="features">
-            <div class="card">
-                <h4>Блог жана материалдар</h4>
-                <p>Күнүмдүк жашоого ылайыктуу кеңештер, DIY идеялар.</p>
+            <div class="col-md-4">
+                <div class="card shadow-sm text-center">
+                    <div class="card-body">
+                        <h5>Экономика жана башкаруу</h5>
+                        <p>Бизнес, финансы, менеджмент</p>
+                    </div>
+                </div>
             </div>
-            <div class="card">
-                <h4>Жашыл өнүмдөр</h4>
-                <p>Эко товарлар жана сунушталган бренддер.</p>
-            </div>
-            <div class="card">
-                <h4>Жергиликтүү долбоорлор</h4>
-                <p>Коомдук иш-чаралар жана волонтерлук.</p>
+
+            <div class="col-md-4">
+                <div class="card shadow-sm text-center">
+                    <div class="card-body">
+                        <h5>Педагогика</h5>
+                        <p>Билим берүү жана окутуу технологиялары</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Блог -->
-    <section id="blog" class="section">
-        <h2>Акыркы макалалар</h2>
-        <div class="posts">
-            <article class="post card">
-                <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d" alt="" />
-                <h4>Үйдө компост жасоо</h4>
-                <p>Баштоо жол-жоболору жана кеңештер.</p>
-            </article>
+    <!-- Жаңылыктар -->
+    <section class="mb-5">
+        <h2 class="text-center mb-4">Акыркы жаңылыктар</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h6>Ачык эшиктер күнү</h6>
+                        <p class="text-muted">
+                            Абитуриенттер үчүн университет менен таанышуу.
+                        </p>
+                    </div>
+                </div>
+            </div>
 
-            <article class="post card">
-                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="" />
-                <h4>Пластикти азайтуу</h4>
-                <p>Күнүмдүк практика үчүн 7 жөнөкөй ыкма.</p>
-            </article>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h6>Илимий конференция</h6>
+                        <p class="text-muted">
+                            Студенттердин жана окутуучулардын илимий иштери.
+                        </p>
+                    </div>
+                </div>
+            </div>
 
-            <article class="post card">
-                <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="" />
-                <h4>Үй-бүлөлүк бакча</h4>
-                <p>Кичинекей бакча идеялары жана кеңештер.</p>
-            </article>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h6>Эл аралык кызматташтык</h6>
+                        <p class="text-muted">
+                            Чет өлкөлүк университеттер менен өнөктөштүк.
+                        </p>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- Байланыш -->
-    <section id="contact" class="section">
-        <h2>Байланыш</h2>
-        <div class="card contact">
-            <form>
-                <input type="text" placeholder="Атыңыз" />
-                <input type="email" placeholder="Email" />
-                <textarea rows="4" placeholder="Суроо/пикир"></textarea>
-                <button class="btn" type="button">Жөнөтүү</button>
-            </form>
-        </div>
-    </section>
+
 
 </main>
 
+<!-- FOOTER -->
+<footer th:insert="blocks/footer :: footer"></footer>
 
-<div th:insert="blocks/footer :: footer">
-
-</div>
-
-<!--<p th:text="|Салам, ${title}!|" />-->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
